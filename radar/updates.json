@@ -1,5 +1,17 @@
 [
  {
+  "date": "2026-11-02",
+  "title": "Radar sweep: 60 new papers mapped to the curriculum",
+  "items": [
+   "60 new papers since the last sweep (RL for LLMs: 28, Agentic RL: 28, Continuous Control: 9, general: 8, Offline RL: 5, Model-Based RL: 5, Exploration: 3, PPO & Policy Gradients: 2, Value Learning: 1)",
+   "\u201cLatent Reasoning in Continuous Space for Unified Multimodal Models\u201d \u2014 RL for LLMs",
+   "\u201cHyperbolic Inverse Reinforcement Learning\u201d \u2014 general RL",
+   "\u201cTowards Understanding the Impact of Plasticity Loss on Reinforcement Learning in Stochastic Environments\u201d \u2014 Agentic RL, Continuous Control",
+   "\u201cROOF: Learning Humanoid Fall Recovery under Overhead Constraints\u201d \u2014 Agentic RL, Continuous Control",
+   "\u201cRAMA: Retrieval-Augmented Multi-Agent Routing with Episodic Memory for LEO Satellite Networks\u201d \u2014 Agentic RL"
+  ]
+ },
+ {
   "date": "2026-10-26",
   "title": "Radar sweep: 60 new papers mapped to the curriculum",
   "items": [

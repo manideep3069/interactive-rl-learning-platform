@@ -1,427 +1,420 @@
 {
- "generated": "2026-10-26T12:00:47+00:00",
+ "generated": "2026-11-02T14:24:31+00:00",
  "papers": [
   {
-   "id": "http://arxiv.org/abs/2610.32971v1",
-   "url": "http://arxiv.org/abs/2610.32971v1",
-   "title": "RobustRLlib: A Unified Library and Benchmark for Robust Reinforcement Learning Algorithms",
-   "published": "2026-10-23T17:57:22Z",
-   "summary": "Robust reinforcement learning (RL) is critical for reliable real-world deployment, where policies may fail under diverse shifts and disruptions. Existing robust RL algorithms offer a rich set of mechanisms and principles, yet two major barriers limit their broader potential: limited algorithm reusability and an unclear empirical capability boundary. We introduce RobustRLlib, an algorithm-centric library and benchmark that addresses both challenges. It integrates 17 representative robust online, ",
-   "chapters": [
-    "ch10"
-   ]
-  },
-  {
-   "id": "http://arxiv.org/abs/2610.32965v1",
-   "url": "http://arxiv.org/abs/2610.32965v1",
-   "title": "RynnUnify: Towards Unified Embodied Brain",
-   "published": "2026-10-23T17:54:07Z",
-   "summary": "We introduce RynnUnify, a 16B unified embodied model that combines strong embodied understanding with long-horizon visual planning through interleaved video--language reasoning. With capabilities spanning spatial reasoning, physical prediction, and grounding, RynnUnify connects an understanding of the physical world with visual anticipation of how it evolves across successive subtasks. Building on these capabilities, we further develop an agentic extension through reinforcement learning to selec",
-   "chapters": [
-    "ch12",
-    "ch8"
-   ]
-  },
-  {
-   "id": "http://arxiv.org/abs/2610.32951v1",
-   "url": "http://arxiv.org/abs/2610.32951v1",
-   "title": "Where Rounding Happens Matters: Rounding-Location Alignment Stabilizes LLM Reinforcement Learning",
-   "published": "2026-10-23T17:45:03Z",
-   "summary": "Reinforcement learning for large language models often uses separate systems for inference and training. Even with identical weights and BF16 tensors, implementation differences can make an intended on-policy update off-policy and destabilize training. Existing remedies align the entire inference and training stacks, change global precision, or modify the learning algorithm. We ask whether aligning selected parts of the execution stack can stabilize BF16 RL while other implementation differences",
+   "id": "http://arxiv.org/abs/2610.42149v1",
+   "url": "http://arxiv.org/abs/2610.42149v1",
+   "title": "Latent Reasoning in Continuous Space for Unified Multimodal Models",
+   "published": "2026-10-30T17:59:43Z",
+   "summary": "Unified Multimodal Models (UMMs) achieve remarkable success on diverse multimodal understanding and generation tasks, yet they still struggle to effectively leverage language-based chain-of-thought reasoning for image generation. As a result, existing reasoning-augmented UMMs often fail to inherit the test-time scaling and fine-grained controllability observed in large language models. We attribute this failure to a fundamental modality mismatch: reasoning is performed in a discrete token space,",
    "chapters": [
     "ch11"
    ]
   },
   {
-   "id": "http://arxiv.org/abs/2610.32910v1",
-   "url": "http://arxiv.org/abs/2610.32910v1",
-   "title": "Recommender regret for improving regularised RL estimation with bandits and MCTS",
-   "published": "2026-10-23T17:14:15Z",
-   "summary": "Regularised reinforcement learning (RL) algorithms rely on estimators, like Monte Carlo tree search or one-step look-ahead, to provide policy, value, or Q-value estimates in training and inference. However, existing bandit-based estimation frameworks evaluate sampling efficiency, not the quality of estimates. We address this by formalising estimate generation as a recommendation process, treating bandit-based sampling as an improvement operator. To evaluate the quality of a recommendation (estim",
+   "id": "http://arxiv.org/abs/2610.42104v1",
+   "url": "http://arxiv.org/abs/2610.42104v1",
+   "title": "Hyperbolic Inverse Reinforcement Learning",
+   "published": "2026-10-30T17:46:04Z",
+   "summary": "Inverse reinforcement learning (IRL) seeks to infer the reward function underlying observed behavior, but its predictive accuracy and interpretability depend on how that reward is computed from the underlying features. While prior IRL reward functions have been implemented through a variety of techniques including linear weights, neural networks, or other function approximators, none make assumptions about the geometry of the underlying feature space. Inspired by geometric organization observed ",
+   "chapters": []
+  },
+  {
+   "id": "http://arxiv.org/abs/2610.42100v1",
+   "url": "http://arxiv.org/abs/2610.42100v1",
+   "title": "Towards Understanding the Impact of Plasticity Loss on Reinforcement Learning in Stochastic Environments",
+   "published": "2026-10-30T17:43:04Z",
+   "summary": "Deep reinforcement learning (RL) is a powerful framework for sequential decision-making. Despite many high-profile successes in recent years, deep RL is known to be brittle. An emerging line of research attributes this brittleness to a loss of plasticity in neural networks. However, plasticity loss has so far been understudied in stochastic environments. We study this interplay systematically, training SAC agents on three DeepMind Control tasks augmented with controlled levels of observation and",
    "chapters": [
-    "ch9",
-    "ch8"
+    "ch12",
+    "ch7"
    ]
   },
   {
-   "id": "http://arxiv.org/abs/2610.32909v1",
-   "url": "http://arxiv.org/abs/2610.32909v1",
-   "title": "HoloBoxing: A Simple Recipe for Humanoid Boxing with 7 Minutes of Single-GPU Training",
-   "published": "2026-10-23T17:11:28Z",
-   "summary": "HoloBoxing presents a simple recipe for learning humanoid boxing by building on a pretrained whole-body controller. The recipe separates reusable motor skills from task decisions: a compact planner requests future body-point targets, while the frozen controller handles joint-level execution. A learned decoder maps 32-dimensional actions to structured target windows, and measured-state imitation initializes the planner before reinforcement learning. Task learning then refines interaction behavior",
+   "id": "http://arxiv.org/abs/2610.42097v1",
+   "url": "http://arxiv.org/abs/2610.42097v1",
+   "title": "ROOF: Learning Humanoid Fall Recovery under Overhead Constraints",
+   "published": "2026-10-30T17:41:32Z",
+   "summary": "A fallen humanoid beneath an overhead obstacle faces a coupled recovery problem. It must create clearance while organizing support for a stable rise, since attempting to stand before making room can further increase obstruction. We introduce a reinforcement learning method with contact-supported geometric escape guidance, which rewards incremental reduction of robot-obstacle overlap without prescribing an escape path. To achieve this, a learned motion prior, together with posture-dependent suppo",
    "chapters": [
-    "ch10",
+    "ch12",
+    "ch7"
+   ]
+  },
+  {
+   "id": "http://arxiv.org/abs/2610.42068v1",
+   "url": "http://arxiv.org/abs/2610.42068v1",
+   "title": "RAMA: Retrieval-Augmented Multi-Agent Routing with Episodic Memory for LEO Satellite Networks",
+   "published": "2026-10-30T17:26:50Z",
+   "summary": "Low-Earth orbit (LEO) satellite networks present a challenging routing environment due to rapidly changing topology, traffic, and link conditions. Existing deep reinforcement learning (DRL) routing methods typically rely on current observations and information encoded in network weights, limiting their ability to exploit successful past experiences. We propose RAMA, a retrieval-augmented multi-agent DRL framework with Approximate Information State (AIS), in which each satellite combines its loca",
+   "chapters": [
+    "ch12"
+   ]
+  },
+  {
+   "id": "http://arxiv.org/abs/2610.42054v1",
+   "url": "http://arxiv.org/abs/2610.42054v1",
+   "title": "CRoS: Causality Reward on Scrambled CoTs Improves Accuracy and Reasoning Faithfulness",
+   "published": "2026-10-30T17:18:35Z",
+   "summary": "Reinforcement learning with verifiable rewards (RLVR) has become the standard method for training language models to reason. However, RLVR typically relies solely on outcome correctness, which does not guarantee that the CoT causally contributes to the final answer. Without this connection, outcome rewards may fail to reinforce high-quality reasoning. Existing causality metrics assess CoT causality by perturbing the CoT, such as deleting reasoning steps or injecting errors, and measuring changes",
+   "chapters": [
+    "ch11",
     "ch9"
    ]
   },
   {
-   "id": "http://arxiv.org/abs/2610.32887v1",
-   "url": "http://arxiv.org/abs/2610.32887v1",
-   "title": "Reinforcement Learning with Multi-Step Transition Predictions: A Bellman Theory",
-   "published": "2026-10-23T16:55:37Z",
-   "summary": "Multi-step predictions of future transition realizations can improve reinforcement learning, but their value remains difficult to quantify. Directly including these predictions in the state can lead to exponential state-space growth, making direct dynamic programming computationally expensive. We study discounted finite MDPs under a block-feedback protocol: at the start of each K-period block, the decision maker observes $K$-step probabilistic transition predictions for a subset of actions and a",
+   "id": "http://arxiv.org/abs/2610.42028v1",
+   "url": "http://arxiv.org/abs/2610.42028v1",
+   "title": "CausalXRL: Explainable Reinforcement Learning through Causal Graph Reasoning",
+   "published": "2026-10-30T16:55:46Z",
+   "summary": "Reinforcement learning is a powerful paradigm for training autonomous agents and has achieved impressive performance in complex environments. However, this success often comes at the cost of interpretability, diminishing trust and complicating efforts to debug and improve agent behavior. To address these challenges, we introduce CausalXRL, a novel framework for explainable reinforcement learning (XRL). A key feature of CausalXRL is its use of causal graph reasoning, which provides transparent, s",
    "chapters": [
-    "ch11",
-    "ch10"
+    "ch12"
    ]
   },
   {
-   "id": "http://arxiv.org/abs/2610.32881v1",
-   "url": "http://arxiv.org/abs/2610.32881v1",
-   "title": "NgramRL: Accelerating RL Post-Training for Structured Generation via Rollout-Aware N-gram Speculative Decoding",
-   "published": "2026-10-23T16:47:29Z",
-   "summary": "Reinforcement learning (RL) post-training improves the reasoning capabilities of large language models, but its cost is dominated by autoregressive rollout generation, which can exceed 70% of training time. Existing speculative-decoding methods are poorly suited to this setting: model-based drafters consume scarce GPU memory and may become misaligned as the policy evolves, while existing model-free methods do not explicitly exploit repetition across training epochs. We observe that recent rollou",
-   "chapters": [
-    "ch11",
-    "ch8"
-   ]
-  },
-  {
-   "id": "http://arxiv.org/abs/2610.32855v1",
-   "url": "http://arxiv.org/abs/2610.32855v1",
-   "title": "Regularised RL improves sim-to-real transfer",
-   "published": "2026-10-23T16:28:10Z",
-   "summary": "Regularised reinforcement learning (RL) has provable robustness guarantees that should ease the transfer of policies from simulation to robots, known as sim-to-real. Yet, weakly regularised algorithms like Proximal Policy Optimisation (PPO) remain the de facto choice in sim-to-real pipelines, while the practical benefits of regularisation for transfer remain poorly characterised. In this work, we study the sim-to-real performance of commonly used RL algorithms, with the aim of characterising the",
-   "chapters": [
-    "ch7",
-    "ch6"
-   ]
-  },
-  {
-   "id": "http://arxiv.org/abs/2610.32776v1",
-   "url": "http://arxiv.org/abs/2610.32776v1",
-   "title": "Predictive Long-Horizon Progress Modeling with Action-Aware Quantification",
-   "published": "2026-10-23T15:25:06Z",
-   "summary": "Quantitative and dense task progress feedback is essential for robotic manipulation across data curation, policy evaluation, and reinforcement learning. Existing progress annotations often rely on sparse keyframe markings derived from subjective manual judgments, limiting their scalability and cross-task consistency, particularly in long-horizon manipulation. To overcome these challenges, we propose action-aware quantification, a unified progress specification that decomposes long-horizon trajec",
-   "chapters": [
-    "ch11",
-    "ch7"
-   ]
-  },
-  {
-   "id": "http://arxiv.org/abs/2610.32657v1",
-   "url": "http://arxiv.org/abs/2610.32657v1",
-   "title": "DT-JEPA: Learning to Predict Future Representations for Decision-Making",
-   "published": "2026-10-23T14:04:18Z",
-   "summary": "Decision Transformer (DT) has demonstrated strong performance in various offline reinforcement learning (RL) tasks by conditioning action generation on expected future returns and historical trajectories. However, treating expected future returns as the condition provides an incomplete description of the future, as trajectories with different state transitions and behaviors may share similar returns. Moreover, expected future returns inherently depend on task-specific reward functions, which mak",
-   "chapters": [
-    "ch10",
-    "ch8"
-   ]
-  },
-  {
-   "id": "http://arxiv.org/abs/2610.32538v1",
-   "url": "http://arxiv.org/abs/2610.32538v1",
-   "title": "Optimization, Optimal Control, and Reinforcement Learning for Robotics",
-   "published": "2026-10-23T12:17:43Z",
-   "summary": "These lecture notes provide an introduction to optimization, optimal control, and reinforcement learning for robotics, emphasizing their mathematical connections and practical relevance. They present established material compiled and edited by Yonghyeon Lee, rather than new research results. The notes were developed through a human and AI collaborative writing process, with AI assistance in drafting, organizing, and refining the exposition. This first version is a preliminary collection of notes",
-   "chapters": [
-    "ch7"
-   ]
-  },
-  {
-   "id": "http://arxiv.org/abs/2610.32495v1",
-   "url": "http://arxiv.org/abs/2610.32495v1",
-   "title": "MusicTwins: Training Audio-Language Models to Listen like Their Persona",
-   "published": "2026-10-23T11:11:45Z",
-   "summary": "People differ in how they perceive music, what associations they make with it, what they like about it, and how they respond to it. Computational models intended to simulate people in environments that include music should account for these differences. Although LLMs have been shown to reproduce aspects of human behavior, whether audio-language models (ALMs) can reproduce a specific person's responses to textual and musical stimuli remains underexplored. We introduce MusicTwins, a framework that",
-   "chapters": [
-    "ch11"
-   ]
-  },
-  {
-   "id": "http://arxiv.org/abs/2610.32492v1",
-   "url": "http://arxiv.org/abs/2610.32492v1",
-   "title": "Accordion: Elastic-Depth Inference via Fixed-Prefix Layer Looping",
-   "published": "2026-10-23T11:07:45Z",
-   "summary": "Large language models serve applications with diverse inference budgets, but training and maintaining separate models for each budget incurs substantial costs. Recent Looped Transformers enable flexible inference computation through parameter reuse, but maintaining strong performance across different inference budgets remains an open challenge. We introduce Accordion, a mixture-of-experts-based model that supports five inference budgets through fixed-prefix layer looping. Each budget follows a p",
-   "chapters": [
-    "ch11"
-   ]
-  },
-  {
-   "id": "http://arxiv.org/abs/2610.32439v1",
-   "url": "http://arxiv.org/abs/2610.32439v1",
-   "title": "$R^2E:$ A Role-driven Reward Evolutionary Framework for Automated Reward Function Design",
-   "published": "2026-10-23T10:06:40Z",
-   "summary": "Designing effective reward functions is a critical challenge in Reinforcement Learning (RL), which traditionally requires costly manual trial-and-error. While Large Language Model (LLM)-based methods have shown promise in reward design, undifferentiated sampling and limited use of historical feedback often lead to insufficient exploration of the reward space and optimization instability. To address these challenges, we propose $R^2E$, a Role-driven Reward Evolutionary framework for automated rew",
+   "id": "http://arxiv.org/abs/2610.41962v1",
+   "url": "http://arxiv.org/abs/2610.41962v1",
+   "title": "When Is a Game a Markov Decision Process? Correspondences Between Game Theory and Reinforcement Learning",
+   "published": "2026-10-30T16:12:59Z",
+   "summary": "Reinforcement learning and game theory describe the same object from two sides. Game theory says what a rational outcome of a strategic interaction is; reinforcement learning says how an agent could reach one through experience. The two literatures nevertheless keep separate vocabularies for identical structures, and the treatments that bridge them present the correspondence as analogy rather than theorem. This monograph supplies the theorems. A game is a Markov decision process in three distinc",
    "chapters": [
     "ch11",
     "ch12"
    ]
   },
   {
-   "id": "http://arxiv.org/abs/2610.32435v1",
-   "url": "http://arxiv.org/abs/2610.32435v1",
-   "title": "Profile-Driven User Simulation via Reinforcement Learning with Hierarchical Rewards for Task-Oriented Dialogues",
-   "published": "2026-10-23T10:01:41Z",
-   "summary": "Building Task-Oriented Dialogue (TOD) systems for high-value scenarios such as financial marketing requires large volumes of domain-specific dialogue data, which privacy regulations, annotation costs, and the need for expert labor make hard to obtain. User simulation offers a remedy, but existing methods target general-domain dialogue and exhibit two key limitations: insufficient modeling of domain-specific business processes and compliance constraints, and inadequate capture of the colloquial, ",
-   "chapters": [
-    "ch11",
-    "ch12"
-   ]
-  },
-  {
-   "id": "http://arxiv.org/abs/2610.32431v1",
-   "url": "http://arxiv.org/abs/2610.32431v1",
-   "title": "When to Stop Penalizing Actions? Martingale GRPO for VLA Reinforcement Learning",
-   "published": "2026-10-23T09:56:27Z",
-   "summary": "A failed vision-language-action (VLA) rollout does not imply that every action contributed to failure. Yet in group-relative policy optimization (GRPO), a single trajectory-level advantage is assigned to all actions in a rollout. Potentially useful recovery attempts can thus be penalized alongside the errors they aim to correct. Ideal stopping conditions for failure feedback are characterized using success-probability and policy-score martingales. At these stops, the removed gradient contributio",
-   "chapters": [
-    "ch11",
-    "ch12"
-   ]
-  },
-  {
-   "id": "http://arxiv.org/abs/2610.32389v1",
-   "url": "http://arxiv.org/abs/2610.32389v1",
-   "title": "KnitTrans: Coordinated Trajectory Transfer for Effective and Efficient LLM Reinforcement Learning",
-   "published": "2026-10-23T09:15:44Z",
-   "summary": "Trajectory transfer from rollout to training affects both learning quality and system efficiency in large language model reinforcement learning (RL). Enforcing batch-wide training requirements can delay the admission of completed trajectories, resulting in higher architectural staleness: the additional parameter-version gap from disaggregated pipelining relative to colocated execution. Beyond admission, misalignment between data access and training consumption causes redundant movement and unnec",
+   "id": "http://arxiv.org/abs/2610.41949v1",
+   "url": "http://arxiv.org/abs/2610.41949v1",
+   "title": "Optimizing Stochastic Policy Geometry for Few-Step Flow Reinforcement Learning",
+   "published": "2026-10-30T16:05:17Z",
+   "summary": "Few-step flow models generate samples through a handful of large denoising transitions. Applying GRPO to such models requires introducing stochasticity into the denoising transitions, and when a single transition spans a wide range of noise levels, the choice of the resulting stochastic policy becomes a major factor in optimization. Recent constructions constrain the policy to preserve the target flow coefficients, but this constraint admits a family of policies and offers no criterion for choos",
    "chapters": [
     "ch11"
    ]
   },
   {
-   "id": "http://arxiv.org/abs/2610.32324v1",
-   "url": "http://arxiv.org/abs/2610.32324v1",
-   "title": "From Visual Affinity to Learning Credit in Multimodal Reinforcement Learning",
-   "published": "2026-10-23T08:22:16Z",
-   "summary": "Reinforcement learning with verifiable rewards (RLVR) improves multimodal reasoning, but uniformly assigning a single response-level advantage to all tokens overlooks the distinct roles of visual observations and subsequent reasoning. Visual affinity alone is insufficient: predictive states may align with both image and prompt-context representations, and upweighting valid visual observations can amplify their negative-advantage updates when later reasoning fails. To address this issue, we propo",
-   "chapters": [
-    "ch11"
-   ]
-  },
-  {
-   "id": "http://arxiv.org/abs/2610.32241v1",
-   "url": "http://arxiv.org/abs/2610.32241v1",
-   "title": "Spatial Heuristic Strategy based Diffusion Reinforcement Learning for Online 3D Bin Packing",
-   "published": "2026-10-23T06:49:30Z",
-   "summary": "Traditional heuristic methods have accumulated mature experience in core objectives, such as space utilization and layout compactness of 3D bin packing, relying on artificially designed rule-based logic. However, they exhibit obvious limitations in generalization ability and adaptability to dynamic scenarios. Diffusion reinforcement learning, which integrates the spatial search capability of reinforcement learning and the data distribution modeling capability of diffusion learning, has achieved ",
-   "chapters": [
-    "ch10"
-   ]
-  },
-  {
-   "id": "http://arxiv.org/abs/2610.32237v1",
-   "url": "http://arxiv.org/abs/2610.32237v1",
-   "title": "Financial Context-Rich Strategy for Actor-Critic based Agents: A Deep Reinforcement Learning Approach for Stock Trading",
-   "published": "2026-10-23T06:46:09Z",
-   "summary": "In modern financial markets, more than 3/4th of the large volume trade is executed by algorithmic trading based on advanced trading strategies to attain higher precision and speed than traditional human traders. The conventional strategies focused on price-based indicators are inadequate in capturing the market dynamism arising from real-world events such as social sentiments, political instability, or sudden economic shifts. With the rise of Deep Reinforcement Learning (DRL) and data availabili",
+   "id": "http://arxiv.org/abs/2610.41903v1",
+   "url": "http://arxiv.org/abs/2610.41903v1",
+   "title": "Statistical Foundations of Reinforcement Learning: A Non-Asymptotic Perspective",
+   "published": "2026-10-30T15:39:38Z",
+   "summary": "Reinforcement learning (RL) embodies a foundational paradigm for sequential decision-making in the face of uncertainty. The rapid growth of model complexity in emerging applications has significantly amplified the challenges of achieving data-efficient RL, particularly in sample-starved scenarios where data collection may be costly, time-consuming, or even high-stakes. Consequently, understanding and improving the data efficiency of RL algorithms has become a central problem of both fundamental ",
    "chapters": [
     "ch12",
+    "ch10"
+   ]
+  },
+  {
+   "id": "http://arxiv.org/abs/2610.41892v1",
+   "url": "http://arxiv.org/abs/2610.41892v1",
+   "title": "Online Learning of Heterogeneous Locomotion Dynamics under Reinforcement Learning Policies for Precise Loco-Manipulation",
+   "published": "2026-10-30T15:34:35Z",
+   "summary": "How to reuse a pretrained locomotion policy for precise loco-manipulation is still an open problem. We propose an online method to learn the closed-loop dynamics under a frozen locomotion policy. The learned model predicts floating-base motion and improves loco-manipulation accuracy. However, unobserved latent conditions of the policy introduce heterogeneous responses, meaning that the same observed state will lead to different motions. Direct learning without accounting for this heterogeneity i",
+   "chapters": [
     "ch7"
    ]
   },
   {
-   "id": "http://arxiv.org/abs/2610.32234v1",
-   "url": "http://arxiv.org/abs/2610.32234v1",
-   "title": "MS-TTRL: Breaking the Frequency Conflict in Multiple-Solution Test-Time Reinforcement Learning",
-   "published": "2026-10-23T06:44:50Z",
-   "summary": "Scientific, engineering, and mathematical reasoning tasks can admit multiple valid solutions, while exhaustive annotation of the full solution set is often prohibitively costly. Test-time reinforcement learning (TTRL) applies reinforcement learning to unlabeled test instances, offering a label-free approach to multiple-solution reasoning. In this setting, generation frequency serves two opposing objectives: correctness estimation favors frequent outcomes, whereas outcome-level diversity preserva",
+   "id": "http://arxiv.org/abs/2610.41809v1",
+   "url": "http://arxiv.org/abs/2610.41809v1",
+   "title": "Continual Reinforcement Learning Is an Integration Problem",
+   "published": "2026-10-30T14:35:20Z",
+   "summary": "This paper presents an opinionated set of ten desiderata intended to inform the design and evaluation of reinforcement-learning agents that learn continually throughout a continuing lifetime. We use these desiderata to examine a representative selection of existing approaches. Progress on individual desiderata is valuable, but the longer-term aim should be to integrate all ten within a single agent. To our knowledge, no published evaluation has yet provided evidence for such an integration. Like",
+   "chapters": [
+    "ch12"
+   ]
+  },
+  {
+   "id": "http://arxiv.org/abs/2610.41754v1",
+   "url": "http://arxiv.org/abs/2610.41754v1",
+   "title": "Multimodal In-Context Learning with Explicit Rule Induction",
+   "published": "2026-10-30T13:57:30Z",
+   "summary": "A central challenge in multimodal in-context learning (MICL) arises from tasks that are ill-defined without context and require uncovering the underlying rules from demonstrations. Existing methods predominantly treat MICL as direct input-output mapping, overlooking the importance of explicitly inducing and reasoning over such rules, limiting both performance and interpretability. We propose ERIM, Explicit Rule-Induction for Multimodal In-Context Learning, a unified framework that enhances MICL ",
    "chapters": [
     "ch11"
    ]
   },
   {
-   "id": "http://arxiv.org/abs/2610.32212v1",
-   "url": "http://arxiv.org/abs/2610.32212v1",
-   "title": "SOPO: Socratic Guided Policy Optimization for Span-Level Hallucination Detection",
-   "published": "2026-10-23T06:08:17Z",
-   "summary": "Large Language Models (LLMs) have gained widespread adoption in various natural language processing tasks, but suffer from hallucination issues where they generate unfaithful or inconsistent content. While Reinforcement Learning with Verifiable Rewards (RLVR) has shown promising applications in reasoning tasks, its application to span-level hallucination detection is challenged by localization ambiguity, reward sparsity on hard examples, and uncontrolled length inflation. To address these issues",
+   "id": "http://arxiv.org/abs/2610.41663v1",
+   "url": "http://arxiv.org/abs/2610.41663v1",
+   "title": "ResMerge: Residual Policy Learning and Merging for Continual Adaptation of Pre-trained Robot Policies",
+   "published": "2026-10-30T12:33:47Z",
+   "summary": "Continual adaptation to new tasks is essential for robots deployed in the real world, but adapting pre-trained policies remains challenging due to parameter growth and the need for continual demonstration collection. Parameter-Efficient Continual Fine-Tuning (PECFT) isolates task-specific updates, but adapter-per-task designs require demonstrations and grow with the task set. We propose ResMerge, a two-stage framework that learns mergeable residual policies atop a frozen pre-trained policy: resi",
    "chapters": [
-    "ch11",
-    "ch12"
+    "ch7"
    ]
   },
   {
-   "id": "http://arxiv.org/abs/2610.32194v1",
-   "url": "http://arxiv.org/abs/2610.32194v1",
-   "title": "Dual-Adaptive Z-Score PPO: Dynamic Clipping Using Action Confidence and Normalized Advantage Magnitude",
-   "published": "2026-10-23T05:40:26Z",
-   "summary": "Proximal Policy Optimization (PPO) remains a popular on-policy reinforcement learning algorithm owing to its stability and ease of implementation. Its clipping threshold, however, is fixed, so every training sample receives the same trust-region width regardless of how reliable the corresponding policy update is. This work examines adaptive-clipping variants of PPO in which the constant clipping parameter is replaced by sample-dependent thresholds computed from policy and return statistics. The ",
+   "id": "http://arxiv.org/abs/2610.41647v1",
+   "url": "http://arxiv.org/abs/2610.41647v1",
+   "title": "Risk-Sensitive Mission Planning for Multi-Target On-Orbit Inspection via Distributional Reinforcement Learning",
+   "published": "2026-10-30T12:20:29Z",
+   "summary": "Multi-target on-orbit servicing missions require planning tools that can adapt to evolving operational conditions while accounting for the outcome variability inherent to safety-critical spaceflight. This paper presents an adaptive planning approach for multi-target servicing campaigns in low Earth orbit and applies it to inspection missions flown by a low-thrust servicer. The approach is based on Distributional Reinforcement Learning, which learns the full distribution of mission returns and th",
    "chapters": [
-    "ch7",
-    "ch6"
-   ]
-  },
-  {
-   "id": "http://arxiv.org/abs/2610.32177v1",
-   "url": "http://arxiv.org/abs/2610.32177v1",
-   "title": "$\u03a8$-0.6: Adaptive Streams of Thought in a Unified Vision-Language World Model",
-   "published": "2026-10-23T05:24:02Z",
-   "summary": "Humans reason about the physical world by flexibly combining different forms of inference as a problem unfolds. Achieving this flexibility is a major open challenge in AI: capabilities often remain separated across specialized models, limiting how they can be composed and jointly adapted to a task. We introduce $\u03a8$-0.6, a unified vision-language world model that adaptively composes perception, language, geometry, and simulation within a shared reasoning process we call streams of thought. These ",
-   "chapters": [
+    "ch12",
     "ch8"
    ]
   },
   {
-   "id": "http://arxiv.org/abs/2610.32143v1",
-   "url": "http://arxiv.org/abs/2610.32143v1",
-   "title": "Geometry-Aware Reinforcement Learning for Close-Fitting Wearable Insertion",
-   "published": "2026-10-23T04:17:15Z",
-   "summary": "Robot-assisted dressing is particularly challenging due to narrow openings and articulated body parts. Even small errors in the relative pose between the body part and garment opening can cause snagging, missed insertion, or incomplete dressing. To address these challenges, we formulate dressing as a geometry-aware insertion problem that represents task-relevant spatial relationships between the body part and object opening, rather than relying on the full deformable-object state. Based on this ",
+   "id": "http://arxiv.org/abs/2610.41639v1",
+   "url": "http://arxiv.org/abs/2610.41639v1",
+   "title": "Chance-Constrained Inspection Viewpoint Sequencing for On-Orbit Servicing via Safe Reinforcement Learning",
+   "published": "2026-10-30T12:15:31Z",
+   "summary": "Autonomous inspection of a target spacecraft is typically the initial step in on-orbit servicing. Planning close-proximity observation viewpoints involves a complex combinatorial problem constrained by coverage, fuel, and safety considerations. This paper models the viewpoint selection as a Constrained Markov Decision Process (CMDP) and applies Proximal Policy Optimization with Lagrangian relaxation to solve it. The system combines a high-level planner, which sequences camera viewpoints on an ob",
+   "chapters": [
+    "ch8",
+    "ch6"
+   ]
+  },
+  {
+   "id": "http://arxiv.org/abs/2610.41629v1",
+   "url": "http://arxiv.org/abs/2610.41629v1",
+   "title": "GRIT: Gradient Masking for Visually Misgrounded Tokens in Text-Rich Reasoning",
+   "published": "2026-10-30T12:05:54Z",
+   "summary": "Reinforcement learning with verifiable rewards (RLVR) has recently been extended to vision-language models (VLMs), yet its effectiveness remains limited for text-rich reasoning tasks. We highlight a key factor contributing to this limitation: models frequently arrive at correct final answers despite misperceiving visual information during intermediate steps. We define this phenomenon as Correct-but-Visually-Misgrounded Reasoning (CVMR). Because standard RLVR rewards only final-answer correctness",
+   "chapters": [
+    "ch11",
+    "ch10"
+   ]
+  },
+  {
+   "id": "http://arxiv.org/abs/2610.41616v1",
+   "url": "http://arxiv.org/abs/2610.41616v1",
+   "title": "What Should LLMs Forget: Reinforcement Unlearning of Knowledge Associations",
+   "published": "2026-10-30T11:55:35Z",
+   "summary": "Large language models (LLMs) acquire extensive factual knowledge during pre-training, which may include sensitive, private, or copyrighted information, motivating the development of unlearning methods that selectively remove specific knowledge while preserving general capabilities. However, existing approaches typically optimize entire responses without explicitly identifying the knowledge to be forgotten, resulting in coarse and uncontrolled forgetting. To address this, we revisit the forgettin",
+   "chapters": [
+    "ch11"
+   ]
+  },
+  {
+   "id": "http://arxiv.org/abs/2610.41482v1",
+   "url": "http://arxiv.org/abs/2610.41482v1",
+   "title": "KEEPER: Learning Control-Sufficient Textual Memory for Long-Horizon LLM Agents",
+   "published": "2026-10-30T09:36:06Z",
+   "summary": "Recursive textual memory can carry earlier errors into later updates, yet task performance alone does not establish memory reliability. We define self-consistency bias as the persistence of incorrect claims already present in the incoming memory. We present KEEPER, a comparative analysis of four auxiliary objectives along information-content and update-sensitivity axes within a shared recursive interface, examining how supervision targets relate to agent performance. Among evaluated conditions, ",
    "chapters": [
     "ch11",
     "ch12"
    ]
   },
   {
-   "id": "http://arxiv.org/abs/2610.32132v1",
-   "url": "http://arxiv.org/abs/2610.32132v1",
-   "title": "SyncPro: Synchronous Reasoning and Responding for Proactive Streaming Video Understanding",
-   "published": "2026-10-23T03:58:17Z",
-   "summary": "Proactive streaming video understanding requires assistants to track unfolding events and respond when a user's requested condition is met. To make these decisions, assistants must accumulate relevant evidence and reassess response conditions as new observations arrive. Existing work offers complementary capabilities for this process: proactive video assistants learn when to respond, while streaming video reasoning methods generate scheduled intermediate text to organize observations and support",
+   "id": "http://arxiv.org/abs/2610.41445v1",
+   "url": "http://arxiv.org/abs/2610.41445v1",
+   "title": "From Representation to Readout: Mechanistic Analysis of Membership Signals in Language Models",
+   "published": "2026-10-30T08:47:07Z",
+   "summary": "Membership inference aims to determine whether a particular example was included in a model's training data. Such membership signals are often broadly described as memorization, while the underlying mechanisms can involve both how information is represented internally and how it is accessed by the model to produce behaviors. We therefore present a mechanistic study of membership signals in large language models (LLMs). We introduce Decodable Information Score, Used Information Score, and Readout",
+   "chapters": [
+    "ch11"
+   ]
+  },
+  {
+   "id": "http://arxiv.org/abs/2610.41380v1",
+   "url": "http://arxiv.org/abs/2610.41380v1",
+   "title": "Pinching Antennas for ISAC: Waveguide Architectures, Solutions, and Future Directions",
+   "published": "2026-10-30T07:45:16Z",
+   "summary": "Integrated sensing and communication (ISAC) is a core design principle for sixth-generation (6G) wireless systems, yet fixed antenna geometry limits its performance. Pinching antenna systems (PASS) guide electromagnetic waves along dielectric waveguides and radiate them through position-adaptive antennas, allowing communication links and sensing observations to benefit from spatial reconfiguration. This article reviews PASS-enabled ISAC through single-waveguide, multi-waveguide, and segmented-wa",
+   "chapters": [
+    "ch12"
+   ]
+  },
+  {
+   "id": "http://arxiv.org/abs/2610.41348v1",
+   "url": "http://arxiv.org/abs/2610.41348v1",
+   "title": "Joint-Health-Aware Reinforcement Learning for Robust Robot Control Under Actuator Degradation",
+   "published": "2026-10-30T07:05:58Z",
+   "summary": "Robots deployed in unstructured environments are susceptible to actuator-authority degradation, which reduces the effective control authority of individual actuators and can cause reinforcement learning policies trained under nominal dynamics to fail. Existing robustness approaches rely on discrete fault labels, broad domain randomization, or global latent variables, often without explicitly modeling continuous per-joint residual actuation capability. We propose a joint-health-aware reinforcemen",
+   "chapters": [
+    "ch7"
+   ]
+  },
+  {
+   "id": "http://arxiv.org/abs/2610.41336v1",
+   "url": "http://arxiv.org/abs/2610.41336v1",
+   "title": "HandMimicX: Learning Human-Like Dexterous Manipulation via an Object-Centric Policy from Egocentric Videos",
+   "published": "2026-10-30T06:51:27Z",
+   "summary": "Learning dexterous manipulation from human videos remains an open challenge, particularly in the context of transferring a single demonstration into a spatially generalizable robotic skill and maintaining physically plausible human-like interactions. Unlike prior works that emphasize hand-motion imitation, we introduce an object-centric framework for acquiring dexterous skills from egocentric human RGB-D videos. Within our framework, we formulate the reinforcement learning (RL) objective in term",
+   "chapters": [
+    "ch10",
+    "ch7"
+   ]
+  },
+  {
+   "id": "http://arxiv.org/abs/2610.41304v1",
+   "url": "http://arxiv.org/abs/2610.41304v1",
+   "title": "ART of PIV: Agentic Real-Time Particle Image Velocimetry for Active Flow Control",
+   "published": "2026-10-30T06:04:36Z",
+   "summary": "Particle image velocimetry (PIV) measures fluid motion from images of tracer particles, but its accuracy depends on choices throughout the estimation pipeline, including image preprocessing, flow estimation, and postprocessing. These choices are typically left to expert tuning, and a fixed configuration can become less accurate as conditions change. This matters especially when PIV supplies feedback for real-time control, where measurements must be both accurate and fast, and flow conditions var",
+   "chapters": [
+    "ch12",
+    "ch8"
+   ]
+  },
+  {
+   "id": "http://arxiv.org/abs/2610.41303v1",
+   "url": "http://arxiv.org/abs/2610.41303v1",
+   "title": "rl_rob: A transparent, from-scratch Python library for teaching reinforcement learning from tabular methods to deep policy gradients",
+   "published": "2026-10-30T06:04:29Z",
+   "summary": "rl_rob is an open-source Python library for teaching reinforcement learning. It implements the arc of a modern course, from tabular temporal-difference learning through linear function approximation to deep value-based and policy-gradient methods, with every algorithm written from first principles so that its update rule is visible in a few lines of code. All agents share one interface, so learners can compare methods directly across stages and trace a deep reinforcement learning update from the",
+   "chapters": [
+    "ch12",
+    "ch6"
+   ]
+  },
+  {
+   "id": "http://arxiv.org/abs/2610.41301v1",
+   "url": "http://arxiv.org/abs/2610.41301v1",
+   "title": "Subliminal Reinforcement Learning: traits travel through a judge's scores",
+   "published": "2026-10-30T06:02:21Z",
+   "summary": "Subliminal learning, the transfer of a model's trait through data with no semantic trace of it, has been shown for students trained on a teacher's text. Post-training relies on group relative policy optimization with a language-model judge, where the student learns only from its own outputs and one judge's scores. We show this suffices: a student writes invented syllables or numbers, a judge made to prefer one animal scores them, and the student's preference moves toward that animal relative to ",
+   "chapters": [
+    "ch11"
+   ]
+  },
+  {
+   "id": "http://arxiv.org/abs/2610.41225v1",
+   "url": "http://arxiv.org/abs/2610.41225v1",
+   "title": "RTL-Interact: Training EDA-Interactive Models for Multi-Task RTL Design",
+   "published": "2026-10-30T04:03:39Z",
+   "summary": "Large language models offer a promising route to register-transfer-level (RTL) design, but reliable implementations require checking and revision based on electronic design automation (EDA) tools' feedback. Existing RTL-specialized models often lack learned interaction with such EDA tools or rely on separate generation and repair components. We introduce RTL-Interact, a multi-task post-training framework that trains a single RTL-specialized model to generate RTL, construct task-appropriate EDA c",
+   "chapters": [
+    "ch11"
+   ]
+  },
+  {
+   "id": "http://arxiv.org/abs/2610.41143v1",
+   "url": "http://arxiv.org/abs/2610.41143v1",
+   "title": "TalentRL: Strategy-Guided Reinforcement Learning for Hierarchical Skill Routing",
+   "published": "2026-10-30T02:03:55Z",
+   "summary": "Natural-language skills enable large language model (LLM) agents to reuse procedures across tasks, yet most systems retrieve individual skills from a flat SkillBank without explicitly modeling the high-level strategy that governs their selection and use. We introduce TalentRL, a strategy-guided reinforcement learning framework for hierarchical routing over procedural memory. Coarse-grained talents represent recurring strategies for skill use, while fine-grained skills provide executable procedur",
+   "chapters": [
+    "ch11",
+    "ch12"
+   ]
+  },
+  {
+   "id": "http://arxiv.org/abs/2610.41073v1",
+   "url": "http://arxiv.org/abs/2610.41073v1",
+   "title": "bf16 Rounding Silently Discards Most RL Policy Updates: A Hidden Training-Inference Mismatch and an Unbiased One-Line Fix",
+   "published": "2026-10-29T23:40:32Z",
+   "summary": "Reinforcement learning (RL) post-training of language models keeps fp32 master weights in the optimizer and serves rollouts from a bf16 copy produced by round-to-nearest conversion. At the learning rates in common use, most per-step updates are smaller than half a bf16 spacing and the conversion discards them: on Qwen3-1.7B only 0.4-0.5% of served weights change per step, and the policy that generates the training data lags the optimizer by 50-150 steps. Existing mismatch corrections cannot see ",
+   "chapters": [
+    "ch11"
+   ]
+  },
+  {
+   "id": "http://arxiv.org/abs/2610.41055v1",
+   "url": "http://arxiv.org/abs/2610.41055v1",
+   "title": "Communication-Efficient Private Federated Reinforcement Learning with Post-Quantum Authentication for Vehicular Networks",
+   "published": "2026-10-29T22:52:45Z",
+   "summary": "Federated reinforcement learning supports cooperative vehicular routing without centralizing trajectory data, but model updates may reveal private information and incur communication overhead over intermittent vehicle-to-infrastructure links, particularly when post-quantum authentication is required. We study correlated private quantization, using complementary shared randomness between paired vehicles to reduce aggregation mean squared error while preserving the marginal parameter-level local d",
    "chapters": []
   },
   {
-   "id": "http://arxiv.org/abs/2610.32130v1",
-   "url": "http://arxiv.org/abs/2610.32130v1",
-   "title": "TravSUITE: Traversability via Self-Supervised, Uncertainty-Aware IRL and Terrain Estimation",
-   "published": "2026-10-23T03:56:47Z",
-   "summary": "Traversability analysis in off-road settings remains a fundamental challenge for mobile robots. Key difficulties include constructing an accurate and expressive local map from multimodal sensor data, and using the map to design traversability rules that yield desirable navigation behavior. Importantly, this system must be resilient to the limited sensing regime brought about by complex environments and high speeds. In this paper, we present TravSUITE, a traversability system suitable for high-sp",
+   "id": "http://arxiv.org/abs/2610.41041v1",
+   "url": "http://arxiv.org/abs/2610.41041v1",
+   "title": "Before We Adapt: The Zero-Shot Generalization Bottleneck in Continual World Models",
+   "published": "2026-10-29T22:32:09Z",
+   "summary": "Continual reinforcement learning (CRL) requires agents to operate under environmental changes while reusing prior knowledge whenever possible. We argue that model-based reinforcement learning provides a promising framework for this setting because learned world models (WMs) can, in principle, support change detection, knowledge reuse, adaptation, and acquisition of new knowledge. However, such benefits depend heavily on whether the learned model can generalize beyond the contexts in which it was",
    "chapters": [
-    "ch8",
-    "ch7"
+    "ch12",
+    "ch8"
    ]
   },
   {
-   "id": "http://arxiv.org/abs/2610.32125v1",
-   "url": "http://arxiv.org/abs/2610.32125v1",
-   "title": "Conditional Flow Models for Offline Maximum Entropy Reinforcement Learning",
-   "published": "2026-10-23T03:51:58Z",
-   "summary": "Offline maximum entropy reinforcement learning seeks to estimate the optimal soft action-value function \\(Q^*\\) from a fixed dataset without further interaction with the environment. Although \\(Q^*\\) is characterized by the soft optimal Bellman equation, the corresponding Bellman operator cannot be evaluated directly because both the reward distribution and the transition kernel are unknown. Consequently, estimating \\(Q^*\\) requires the joint treatment of environment modeling and value function ",
+   "id": "http://arxiv.org/abs/2610.41022v1",
+   "url": "http://arxiv.org/abs/2610.41022v1",
+   "title": "Density-Guided Bootstrap Boundaries for Latent World-Model Reinforcement Learning",
+   "published": "2026-10-29T22:05:09Z",
+   "summary": "Latent world models allow reinforcement learning agents to learn policies from imagined trajectories, yet determining the optimal depth of model reliance remains a fundamental challenge. Fixed imagination horizons apply uniform prediction depths regardless of trajectory reliability, exposing target values to compounding model error or over-relying on critic approximations. We introduce density-guided bootstrap boundaries, a trajectory-dependent mechanism that adapts the depth of imagined returns",
    "chapters": [
     "ch11",
-    "ch10"
+    "ch12"
    ]
   },
   {
-   "id": "http://arxiv.org/abs/2610.32101v1",
-   "url": "http://arxiv.org/abs/2610.32101v1",
-   "title": "PRISM: Promoting Sampling Diversity of Large Language Models with Implicit Stochastic Modulation",
-   "published": "2026-10-23T03:04:58Z",
-   "summary": "Large language models (LLMs) exhibit mode collapse, where their output distribution concentrates on familiar semantic modes. When diversity disappears, repeated sampling becomes semantic repetition rather than discovery, making rare but stronger solutions unlikely to surface and leaving self-evolution and continual learning difficult to sustain. Most remedies intervene only at inference time, shaping sam- ples without making diversity a model capability. We propose PRISM, a training-time framewo",
+   "id": "http://arxiv.org/abs/2610.40998v1",
+   "url": "http://arxiv.org/abs/2610.40998v1",
+   "title": "Steering Vectors as a Training Signal in LLM Post-Training",
+   "published": "2026-10-29T21:28:51Z",
+   "summary": "Steering vectors (SVs) are residual-stream directions that shift the behavior of LLMs when added to hidden states at inference time. While prior work has mainly used SVs as post-hoc controls, we ask whether the same directions can also guide parameter updates during post-training. We study this question across supervised learning, including SFT and distillation, and reinforcement learning with verifiable rewards (RLVR). Our framework considers two intervention regimes: a hidden-state hook during",
+   "chapters": [
+    "ch11",
+    "ch12"
+   ]
+  },
+  {
+   "id": "http://arxiv.org/abs/2610.40945v1",
+   "url": "http://arxiv.org/abs/2610.40945v1",
+   "title": "On the Origin and Evolution of Training-Inference Mismatch in LLM Reinforcement Learning",
+   "published": "2026-10-29T20:23:04Z",
+   "summary": "On-policy reinforcement learning for large language models assumes that training responses are sampled from the current policy. In practice, an inference engine samples the responses and a separate trainer computes the gradients, and the \\textbf{training-inference mismatch} between the two makes the training data off-policy. The mismatch has two sources, the numerics of the engine and the stale weights of asynchronous sampling, and a correction that stabilizes training under one source can fail ",
    "chapters": [
     "ch11"
    ]
   },
   {
-   "id": "http://arxiv.org/abs/2610.32093v1",
-   "url": "http://arxiv.org/abs/2610.32093v1",
-   "title": "DiscoDemo: Discovering Efficient and Diverse Robot Demonstrations for Imitation Learning",
-   "published": "2026-10-23T02:55:17Z",
-   "summary": "Behavior cloning for robotic manipulation is highly sensitive to the coverage of its training data, yet collecting diverse successful demonstrations remains costly. We study reinforcement learning (RL) not as a deployable controller, but as a data generator for downstream visuomotor imitation learning. Our key premise is that multiple successful solution modes cover a broader range of successful trajectories than repeatedly collecting a single narrow solution. We introduce DiscoDemo, which train",
+   "id": "http://arxiv.org/abs/2610.40926v1",
+   "url": "http://arxiv.org/abs/2610.40926v1",
+   "title": "CoFiBreak: A Coarse-to-Fine Diversity Reward for Effective Multi-Turn Jailbreak",
+   "published": "2026-10-29T19:51:36Z",
+   "summary": "Automated red teaming trains an attacker large language model (LLM) to elicit harmful responses from a victim LLM, but reinforcement learning can collapse attackers onto a narrow set of prompts when attack success is the only reward. Such a collapse of attack diversity can bias safety evaluation toward repeatedly testing near-duplicate attack patterns rather than the underlying harmful intents. Existing methods often trade off attack success or inference cost for greater content or strategy dive",
    "chapters": [
-    "ch10",
+    "ch11"
+   ]
+  },
+  {
+   "id": "http://arxiv.org/abs/2610.40902v1",
+   "url": "http://arxiv.org/abs/2610.40902v1",
+   "title": "FlapSim: A Composable MuJoCo Simulation Platform and Reduced-Order Aerodynamic Model Hierarchy for Flapping-Wing Robotics",
+   "published": "2026-10-29T19:25:20Z",
+   "summary": "Flapping-wing simulation must reconcile high-frequency wingbeat aerodynamics with the slower dynamics relevant to flight control and reinforcement learning. We present FlapSim, a modular open-source MuJoCo simulation platform that combines robot descriptions, wing geometry, and composable aerodynamic models in a deterministic simulation pipeline. Across $48$ held-out scenarios spanning frequency, gimbal, wind, frequency-step, gust, and cross-robot flat-plate regimes, we compare five reduced-orde",
+   "chapters": [
+    "ch11",
     "ch7"
    ]
   },
   {
-   "id": "http://arxiv.org/abs/2610.32034v1",
-   "url": "http://arxiv.org/abs/2610.32034v1",
-   "title": "PPO vs. SAC: A Comparative Study for Cooperative Motion Control of Dual-Arm Space Robots",
-   "published": "2026-10-23T01:22:07Z",
-   "summary": "The growing population of orbital debris has intensified interest in active debris removal and on-orbit servicing, for which dual-arm space manipulators offer improved grasping stability and load distribution relative to single-arm systems. However, coordinating two manipulators under inter-arm collision avoidance, orientation alignment, and sensing uncertainty remains challenging. This paper develops a coordinated reinforcement learning framework for cooperative motion planning of a dual-arm sp",
+   "id": "http://arxiv.org/abs/2610.40799v1",
+   "url": "http://arxiv.org/abs/2610.40799v1",
+   "title": "CaPtain: A Pipeline for Post-Training Code-as-Policy Robot Agents",
+   "published": "2026-10-29T18:01:07Z",
+   "summary": "Across coding, web, and tool-use tasks, language-model agents are now routinely trained with the same recipe: supervised fine-tuning (SFT) to learn the interface, then multi-turn reinforcement learning (RL) to master it. Code-as-policy (CaP) casts robot manipulation in the same form, as the policy writes code against robot APIs and reads back the results, so the same recipe should apply. Yet existing CaP agents sidestep training: they either prompt closed frontier models or delegate manipulation",
    "chapters": [
     "ch11",
-    "ch8"
-   ]
-  },
-  {
-   "id": "http://arxiv.org/abs/2610.31991v1",
-   "url": "http://arxiv.org/abs/2610.31991v1",
-   "title": "REDAR: Reinforcement-Driven Adaptive Regularisation for Class Incremental Learning",
-   "published": "2026-10-22T23:15:36Z",
-   "summary": "Regularisation-based class-incremental learning (CIL) methods control the stability-plasticity trade-off through fixed coefficients tuned offline, independently of the continual learning objective and blind to phase-specific variations in data volume, task difficulty, and class similarity. We argue this is a fundamental mismatch and propose REDAR: Reinforcement-Driven Adaptive Regularisation for Class Incremental Learning, which treats regularisation strength selection as a sequential decision p",
-   "chapters": [
-    "ch12",
-    "ch10"
-   ]
-  },
-  {
-   "id": "http://arxiv.org/abs/2610.31945v1",
-   "url": "http://arxiv.org/abs/2610.31945v1",
-   "title": "Kolibri: A Sovereign European Model on the Pareto Frontier",
-   "published": "2026-10-22T21:45:10Z",
-   "summary": "This report introduces Kolibri, an English-German mixture-of-experts transformer with 78.1B total parameters and 3.46B active parameters per token, released as open weights under the Apache 2.0 licence. We built Kolibri for sovereign and specialised deployment, with a particular focus on German and on regulated domains such as public administration, industry, and aerospace. To support these settings, we control the full model-development process, including data, architecture, training infrastruc",
-   "chapters": [
     "ch12"
    ]
   },
   {
-   "id": "http://arxiv.org/abs/2610.31891v1",
-   "url": "http://arxiv.org/abs/2610.31891v1",
-   "title": "Move, don't think: sample-efficient collision avoidance with lossy proximity sensors",
-   "published": "2026-10-22T20:41:18Z",
-   "summary": "Data-driven robots must learn to avoid collisions with as few demonstrations as possible to avoid collecting large datasets of destructive collision examples. We explore whole-body proximity sensors as inductive biases for learning reflexive collision-dodging behavior and find that lossy sensors with low resolution were stronger biases than high-resolution coverage. We also found that, perhaps unintuitively, anticipating when and where contact happens on the body of a robot reduced its learning ",
+   "id": "http://arxiv.org/abs/2610.40627v1",
+   "url": "http://arxiv.org/abs/2610.40627v1",
+   "title": "ShallowDefend: Harnessing Shallow Safety Alignment for Multi-Turn Defender",
+   "published": "2026-10-29T17:56:53Z",
+   "summary": "Safety alignment has enabled large language models to reliably refuse harmful requests directly, yet the same request distributed across a multi-turn conversation still succeeds far too often. This brittleness has a mechanistic root: Alignment is shallow, with safety behavior concentrated in a model's first few output tokens, and existing defenses inherit the weakness, supervising the surface form of the response without ever giving the model an explicit safety decision to learn. We take the opp",
    "chapters": [
-    "ch7"
+    "ch11"
    ]
   },
   {
-   "id": "http://arxiv.org/abs/2610.31884v1",
-   "url": "http://arxiv.org/abs/2610.31884v1",
-   "title": "Effectiveness of Curriculum Learning Depends on Reward Sparsity and Competing Optima",
-   "published": "2026-10-22T20:25:52Z",
-   "summary": "While animals and people tend to learn a task more quickly and reliably when they first train on simpler versions of it, curriculum learning's effectiveness in artificial settings varies, and appears substantially greater in reinforcement learning than in supervised learning. In this work, we construct and analyze a minimal model of policy learning to better understand why. We consider an open-loop, episodic target interception task whose parameters---especially how close the agent must be to th",
+   "id": "http://arxiv.org/abs/2610.40578v1",
+   "url": "http://arxiv.org/abs/2610.40578v1",
+   "title": "VeriCUA: Verification as Agentic Exploration for Computer-Using Agents",
+   "published": "2026-10-29T17:45:26Z",
+   "summary": "Building and scaling computer-using agents (CUAs) across desktop, mobile, and web environments requires reliable task-completion verification for data curation, evaluation, and reinforcement learning. Typical automated approaches prompt vision-language models (VLMs) to judge trajectories or generate programs to inspect application state. However, both rely on partial views of complex digital environments. VLM judges are restricted to supplied observations, while generated programs depend on acce",
    "chapters": [
+    "ch11",
     "ch12"
    ]
   },
   {
-   "id": "http://arxiv.org/abs/2610.31868v1",
-   "url": "http://arxiv.org/abs/2610.31868v1",
-   "title": "Emergent Cooperative Thermoregulation in Lunar Swarm Robotics",
-   "published": "2026-10-22T19:57:47Z",
-   "summary": "Swarms of small robots are an attractive way to survey lunar caves and lava tubes. Missions such as NASA's CADRE will fly cooperating rovers for distributed mapping, but only in daylight. The 354 h lunar night drops the surface towards 95 K, and the radioisotope heaters that let single rovers survive it cannot be supplied at swarm scale. In this study we investigate whether a swarm can instead use its own members as thermal shielding. We train one policy, shared by all twenty robots, by reinforc",
-   "chapters": [
-    "ch12",
-    "ch7"
-   ]
-  },
-  {
-   "id": "http://arxiv.org/abs/2610.31862v1",
-   "url": "http://arxiv.org/abs/2610.31862v1",
-   "title": "Aligning Large Language Models with Human Feedback: Mathematical Foundations and Algorithm Design",
-   "published": "2026-10-22T19:50:27Z",
-   "summary": "This article provides an introduction to the mathematical foundations and algorithmic frameworks used to align Large Language Models (LLMs) with human intentions, preferences, and values. We discuss standard alignment techniques, such as fine-tuning (SFT), reinforcement learning with human feedback (RLHF), and direct preference optimization (DPO). We also explore the theoretical underpinnings of learning from human preferences, drawing connections to inverse reinforcement learning (IRL) and disc",
+   "id": "http://arxiv.org/abs/2610.40576v1",
+   "url": "http://arxiv.org/abs/2610.40576v1",
+   "title": "PIVOT: Progressive Intervention via Online Teacher Correction",
+   "published": "2026-10-29T17:45:07Z",
+   "summary": "Reinforcement learning from verifiable rewards (RLVR) is limited by sparse outcome-level feedback on hard reasoning tasks: when all rollouts in a group fail, rewards provide no learning signal. Stronger teachers can provide additional guidance, but this raises a central question: how can such signals be incorporated into RLVR to support successful rollouts while remaining learnable for the student? We distinguish two complementary mechanisms: trajectory-level intervention, which improves access ",
    "chapters": [
     "ch11",
-    "ch10"
-   ]
-  },
-  {
-   "id": "http://arxiv.org/abs/2610.31829v1",
-   "url": "http://arxiv.org/abs/2610.31829v1",
-   "title": "SEVI: Safe Evidential Real-World Reinforcement Learning",
-   "published": "2026-10-22T19:08:36Z",
-   "summary": "Real-world reinforcement learning has enabled contact-rich manipulation tasks to be trained directly on physical robots, but unsafe interactions during online learning remain a key barrier to practical deployment. We propose Safe Evidential Real-World Reinforcement Learning (SEVI), a framework for reliability-aware safety intervention during real-world policy learning. SEVI introduces an Evidential Safety Critic that estimates both future constraint-violation risk and epistemic uncertainty in a ",
-   "chapters": [
-    "ch12",
-    "ch10"
-   ]
-  },
-  {
-   "id": "http://arxiv.org/abs/2610.31820v1",
-   "url": "http://arxiv.org/abs/2610.31820v1",
-   "title": "Free Lunch for LLMs Confidence: The RL Critic Already Knows",
-   "published": "2026-10-22T18:57:52Z",
-   "summary": "Reliable confidence estimation is essential for trustworthy deployment of large language models (LLMs), but dedicated confidence training stage requires additional data and compute. We ask a fundamental question: what prediction problem does confidence training actually solve? Inspired by prior work on external confidence estimation, we compare self- and external estimators of comparable capacity trained on the same (question, response, correctness) triples. We show that an external model traine",
-   "chapters": [
-    "ch11",
-    "ch4"
-   ]
-  },
-  {
-   "id": "http://arxiv.org/abs/2610.31812v1",
-   "url": "http://arxiv.org/abs/2610.31812v1",
-   "title": "PrefO2O: Zero-Shot Preference-Based Reinforcement Learning via Offline-to-Online Latent Preference Transfer",
-   "published": "2026-10-22T18:49:10Z",
-   "summary": "Preference-based reinforcement learning (PbRL) has emerged as a promising paradigm for learning robot behaviors aligned with human intent. However, its scalability is fundamentally limited by the need to collect expensive human preference labels for every new task. In this work, we present PrefO2O, an offline-to-online latent preference transfer framework that enables zero-shot PbRL on unseen target tasks without requiring any human feedback. The core idea is to learn a task-invariant latent pre",
-   "chapters": [
-    "ch11",
-    "ch10"
+    "ch12"
    ]
   }
  ]
