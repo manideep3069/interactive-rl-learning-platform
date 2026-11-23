@@ -1,5 +1,17 @@
 [
  {
+  "date": "2026-11-23",
+  "title": "Radar sweep: 60 new papers mapped to the curriculum",
+  "items": [
+   "60 new papers since the last sweep (Agentic RL: 29, RL for LLMs: 29, Continuous Control: 14, Offline RL: 7, general: 3, Exploration: 3, Value Learning: 2, PPO & Policy Gradients: 2, Model-Based RL: 1)",
+   "\u201cSUAF: Spectral Universal Advantage Features for Zero-Shot Policy Improvement\u201d \u2014 Agentic RL",
+   "\u201cSLICR: Strategy Logic-Guided Multi-Agent Reinforcement Learning\u201d \u2014 Agentic RL",
+   "\u201cSearch-RSI: Expanding Search Worlds Along Multimodal Agents' Capability Frontier\u201d \u2014 Agentic RL",
+   "\u201cEfficient VLA Reinforcement Learning via Subchunk Rollouts in Latent World Models\u201d \u2014 Model-Based RL, Continuous Control",
+   "\u201cLearning Inside Types: Epistemic Typestates for Safe Multi-Agent Reinforcement Learning\u201d \u2014 Agentic RL"
+  ]
+ },
+ {
   "date": "2026-11-02",
   "title": "Radar sweep: 60 new papers mapped to the curriculum",
   "items": [
