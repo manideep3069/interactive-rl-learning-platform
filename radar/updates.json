@@ -1,5 +1,17 @@
 [
  {
+  "date": "2026-11-30",
+  "title": "Radar sweep: 60 new papers mapped to the curriculum",
+  "items": [
+   "60 new papers since the last sweep (Agentic RL: 32, RL for LLMs: 29, Offline RL: 8, general: 7, Continuous Control: 6, Exploration: 4, Model-Based RL: 2, PPO & Policy Gradients: 2, Value Learning: 1)",
+   "\u201cPocketRL: Training a 7B Language Model with Reinforcement Learning on One RTX 5090\u201d \u2014 RL for LLMs",
+   "\u201cPisco Sour: Blending Distillation and Demonstrations for End-to-End Driving\u201d \u2014 Exploration",
+   "\u201cLocalization Is Sufficient for GPS-Denied Aerial Navigation\u201d \u2014 Agentic RL",
+   "\u201cExploring the Potential of Multi-objective Optimization for Single-task Model Learning\u201d \u2014 Agentic RL",
+   "\u201cArgus: From Rasterized-Camera Self-Play to Real-Camera Driving\u201d \u2014 Agentic RL, Offline RL"
+  ]
+ },
+ {
   "date": "2026-11-23",
   "title": "Radar sweep: 60 new papers mapped to the curriculum",
   "items": [
