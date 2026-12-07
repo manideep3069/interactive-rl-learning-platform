@@ -1,5 +1,17 @@
 [
  {
+  "date": "2026-12-07",
+  "title": "Radar sweep: 60 new papers mapped to the curriculum",
+  "items": [
+   "60 new papers since the last sweep (Agentic RL: 31, RL for LLMs: 29, Continuous Control: 12, Offline RL: 11, PPO & Policy Gradients: 5, general: 5, Model-Based RL: 3, Exploration: 3)",
+   "\u201cLearning Stunt Driving for Safe Autonomous Agile Maneuvers\u201d \u2014 Continuous Control, PPO & Policy Gradients",
+   "\u201cNo Silver Bullets for Top-Ranked ARC-AGI-2 & 3 Agents\u201d \u2014 RL for LLMs, Agentic RL",
+   "\u201cPathoVERA: Learning and Using Visual Evidence for Generalizable Pathology Reasoning\u201d \u2014 RL for LLMs",
+   "\u201cA Successor-Measure-Based Framework for Unsupervised RL\u201d \u2014 Agentic RL",
+   "\u201cFeynman-0 Flash: First Steps Toward Scalable RL on Science Tasks\u201d \u2014 Agentic RL"
+  ]
+ },
+ {
   "date": "2026-11-30",
   "title": "Radar sweep: 60 new papers mapped to the curriculum",
   "items": [
