@@ -1,5 +1,17 @@
 [
  {
+  "date": "2026-12-15",
+  "title": "Radar sweep: 60 new papers mapped to the curriculum",
+  "items": [
+   "60 new papers since the last sweep (RL for LLMs: 30, Agentic RL: 29, Offline RL: 10, Model-Based RL: 8, Continuous Control: 7, Exploration: 5, general: 4, PPO & Policy Gradients: 3)",
+   "\u201cThe Scar of RL: Membership Inference Attack for Reasoning Models\u201d \u2014 RL for LLMs, Agentic RL",
+   "\u201cNo More Half Measures: CT Report Generation Needs Location, Size, and Better Baselines\u201d \u2014 Agentic RL",
+   "\u201cReinforcement Learning of Reduced-Order Models for Frontal-Plane Stability of Bipedal Systems\u201d \u2014 Continuous Control",
+   "\u201cSLEEVE: Robot-Gated Interventions from Critic Value Trends in Reinforcement Learning\u201d \u2014 Offline RL, Exploration",
+   "\u201cA Transformer-Based Architecture for Reinforcement Learning in Tales of Tribute\u201d \u2014 Agentic RL"
+  ]
+ },
+ {
   "date": "2026-12-07",
   "title": "Radar sweep: 60 new papers mapped to the curriculum",
   "items": [
